@@ -1,0 +1,10 @@
+Buatkan saya aplikasi untuk menggenerate script pada console
+
+Prequisite: 
+User telah login pada ess https://ess.peruri.co.id/ess
+ dengan next js, tailwind, shadcn dengan alur
+1. Pilih Bulan contoh 2025-11
+2. Get data dari internet https://ess.peruri.co.id/ess/index.php/kehadiran/data_kehadiran/tabel_data_kehadiran/11-2025
+3. Tampilkan data dengan filter yang lengkap, terutama pada bagian Jadwal Kerja
+4. Tambahkan fitur generate script seperti pada sebelumnya
+
